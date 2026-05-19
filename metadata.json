@@ -1,0 +1,6 @@
+{
+  "name": "Arbitrage",
+  "description": "Assistant de prise de décision intelligent utilisant l'IA pour analyser les situations via des listes d'avantages/inconvénients, des tableaux comparatifs et des analyses SWOT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
